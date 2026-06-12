@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1B6B3A;
+  --color-primary-light: #248a4b;
+  --color-primary-dark: #124A28;
+  --color-accent: #B8860B;
+  --color-background-app: #F5F5F0;
+  --color-surface: #FFFFFF;
+  --color-danger: #DC2626;
+  --color-warning: #D97706;
+  --color-success: #16A34A;
+  
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-noto: "Noto Sans", ui-sans-serif, system-ui, sans-serif;
+  
+  --radius-xl: 16px;
+}
+
+body {
+  background-color: var(--color-background-app);
+  color: #1f2937;
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Hide scrollbar for clean mobile UI */
+::-webkit-scrollbar {
+  display: none;
+}
