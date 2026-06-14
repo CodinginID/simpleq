@@ -1,0 +1,32 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SIMPELQ">
+  <!-- Maskable-safe: konten penting berada di area tengah ~80% -->
+  <rect width="512" height="512" rx="112" fill="#1B6B3A"/>
+  <rect width="512" height="512" rx="112" fill="url(#g)"/>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.10"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Crescent -->
+  <g transform="translate(256 168)">
+    <circle cx="0" cy="0" r="34" fill="#B8860B"/>
+    <circle cx="14" cy="-6" r="30" fill="#1B6B3A"/>
+  </g>
+
+  <!-- Open book -->
+  <g fill="#ffffff">
+    <path d="M256 252c-34-26-78-30-118-22-8 2-14 9-14 17v118c0 10 9 17 19 15 36-7 74-3 105 19l8 6 8-6c31-22 69-26 105-19 10 2 19-5 19-15V247c0-8-6-15-14-17-40-8-84-4-118 22z" opacity="0.96"/>
+    <path d="M256 252v158" stroke="#1B6B3A" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <!-- text lines on book -->
+  <g stroke="#1B6B3A" stroke-width="7" stroke-linecap="round" opacity="0.55">
+    <path d="M168 296h64"/>
+    <path d="M168 326h64"/>
+    <path d="M168 356h52"/>
+    <path d="M280 296h64"/>
+    <path d="M280 326h64"/>
+    <path d="M292 356h52"/>
+  </g>
+</svg>

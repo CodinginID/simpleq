@@ -11,26 +11,39 @@ export default defineConfig(() => {
       tailwindcss(),
       VitePWA({
         registerType: 'autoUpdate',
-        includeAssets: ['favicon.ico', 'apple-touch-icon.png', 'mask-icon.svg'],
+        includeAssets: ['favicon.svg', 'icon.svg'],
         manifest: {
           name: 'SIMPELQ - Sistem Manajemen Pendidikan',
           short_name: 'SIMPELQ',
           description: "Sistem Informasi Manajemen Pendidikan Lembaga Al-Qur'an",
+          lang: 'id',
+          dir: 'ltr',
           theme_color: '#1B6B3A',
           background_color: '#F5F5F0',
           display: 'standalone',
+          orientation: 'portrait',
+          start_url: '/',
+          scope: '/',
+          categories: ['education', 'productivity'],
           icons: [
+            // SVG vektor — crisp di semua ukuran, sekaligus maskable.
             {
-              src: 'pwa-192x192.png',
-              sizes: '192x192',
-              type: 'image/png'
+              src: 'icon.svg',
+              sizes: 'any',
+              type: 'image/svg+xml',
+              purpose: 'any'
             },
             {
-              src: 'pwa-512x512.png',
-              sizes: '512x512',
-              type: 'image/png',
-              purpose: 'any maskable'
+              src: 'icon.svg',
+              sizes: 'any',
+              type: 'image/svg+xml',
+              purpose: 'maskable'
             }
+          ],
+          shortcuts: [
+            { name: 'Data Santri', short_name: 'Santri', url: '/santri' },
+            { name: 'Keuangan', short_name: 'Keuangan', url: '/keuangan' },
+            { name: 'Hafalan', short_name: 'Hafalan', url: '/hafalan' }
           ]
         },
         workbox: {
