@@ -5,13 +5,12 @@ import App from './App.tsx';
 import './index.css';
 import { registerSW } from 'virtual:pwa-register';
 
-// Register PWA service worker
-const updateSW = registerSW({
-  onNeedRefresh() {
-    console.log('New content available, please refresh.');
-  },
+// SW dikonfigurasi skipWaiting + clientsClaim di workbox:
+// versi baru otomatis aktif dan langsung kendalikan semua tab tanpa intervensi user.
+registerSW({
+  immediate: true,
   onOfflineReady() {
-    console.log('App is ready for offline work.');
+    console.log('[SW] App siap digunakan offline.');
   },
 });
 

@@ -47,11 +47,26 @@ export default defineConfig(() => {
           ]
         },
         workbox: {
+          // SW baru langsung aktif tanpa tunggu tab lama ditutup
+          skipWaiting: true,
+          // SW baru langsung kendalikan semua tab yang sedang terbuka
+          clientsClaim: true,
           globPatterns: ['**/*.{js,css,html,ico,png,svg}'],
-          // SPA fallback: semua navigasi yang tidak ditemukan di cache dilayani index.html
+          // SPA fallback: semua navigasi dilayani index.html
           navigateFallback: 'index.html',
-          // Jangan intercept permintaan ke /api/* (untuk backend nanti)
           navigateFallbackDenylist: [/^\/api\//],
+          // Hapus cache SW lama secara otomatis
+          cleanupOutdatedCaches: true,
+          runtimeCaching: [
+            {
+              urlPattern: /^https:\/\/fonts\.googleapis\.com\/.*/i,
+              handler: 'CacheFirst',
+              options: {
+                cacheName: 'google-fonts-cache',
+                expiration: { maxEntries: 10, maxAgeSeconds: 60 * 60 * 24 * 365 },
+              },
+            },
+          ],
         }
       })
     ],
