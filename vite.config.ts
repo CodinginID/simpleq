@@ -41,9 +41,9 @@ export default defineConfig(() => {
             }
           ],
           shortcuts: [
-            { name: 'Data Santri', short_name: 'Santri', url: '/santri' },
-            { name: 'Keuangan', short_name: 'Keuangan', url: '/keuangan' },
-            { name: 'Hafalan', short_name: 'Hafalan', url: '/hafalan' }
+            { name: 'Data Santri', short_name: 'Santri', url: '/#/santri' },
+            { name: 'Keuangan', short_name: 'Keuangan', url: '/#/keuangan' },
+            { name: 'Hafalan', short_name: 'Hafalan', url: '/#/hafalan' }
           ]
         },
         workbox: {

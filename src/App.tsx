@@ -4,7 +4,7 @@
  */
 
 import { useEffect, type ReactNode } from "react";
-import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import { HashRouter, Routes, Route, Navigate } from "react-router-dom";
 import AppLayout from "./layouts/AppLayout";
 import Dashboard from "./pages/Dashboard";
 import SantriList from "./pages/SantriList";
@@ -31,7 +31,7 @@ export default function App() {
   }, [hydrate]);
 
   return (
-    <BrowserRouter>
+    <HashRouter>
       <Routes>
         <Route path="/login" element={<Login />} />
         <Route
@@ -53,6 +53,6 @@ export default function App() {
           <Route path="faq" element={<FAQ />} />
         </Route>
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
   );
 }
