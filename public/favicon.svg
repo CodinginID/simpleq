@@ -1,0 +1,8 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SIMPELQ">
+  <rect width="64" height="64" rx="16" fill="#1B6B3A"/>
+  <g transform="translate(32 22)">
+    <circle cx="0" cy="0" r="9" fill="#B8860B"/>
+    <circle cx="4" cy="-2" r="8" fill="#1B6B3A"/>
+  </g>
+  <path d="M32 32c-9-7-21-8-31-6-2 0-3 2-3 4v30c0 3 2 5 5 4 9-2 19-1 27 5l2 2 2-2c8-6 18-7 27-5 3 1 5-1 5-4V30c0-2-1-4-3-4-10-2-22-1-31 6z" fill="#ffffff" opacity="0.96" transform="scale(0.62) translate(20 12)"/>
+</svg>

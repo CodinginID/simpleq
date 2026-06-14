@@ -1,0 +1,14 @@
+{
+  "id": "session-1781362449372",
+  "startedAt": "2026-06-13T14:54:09.372Z",
+  "cwd": "/Users/anonymous/Documents/office/codinginid/simpleq",
+  "context": {},
+  "metrics": {
+    "edits": 0,
+    "commands": 0,
+    "tasks": 0,
+    "errors": 0
+  },
+  "endedAt": "2026-06-13T14:55:57.930Z",
+  "duration": 108559
+}

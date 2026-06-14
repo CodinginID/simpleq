@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
 @import "tailwindcss";
 
 @theme {
@@ -11,11 +11,17 @@
   --color-danger: #DC2626;
   --color-warning: #D97706;
   --color-success: #16A34A;
-  
+
   --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
-  --font-noto: "Noto Sans", ui-sans-serif, system-ui, sans-serif;
-  
-  --radius-xl: 16px;
+
+  /* Skala radius konsisten — gantikan nilai arbitrary yang berserakan */
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-2xl: 28px;
+  --radius-3xl: 32px;
+  --radius-4xl: 40px;
 }
 
 body {
@@ -25,7 +31,57 @@ body {
   -webkit-tap-highlight-color: transparent;
 }
 
-/* Hide scrollbar for clean mobile UI */
-::-webkit-scrollbar {
+/* Aksesibilitas: focus ring konsisten untuk navigasi keyboard */
+*:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+
+/* Scrollbar disembunyikan HANYA pada elemen yang opt-in (.hide-scrollbar),
+   bukan global — pengguna desktop tetap punya scrollbar di area utama. */
+.hide-scrollbar::-webkit-scrollbar {
   display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Scrollbar tipis & rapi untuk area konten utama */
+.thin-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+.thin-scrollbar::-webkit-scrollbar-thumb {
+  background-color: rgb(0 0 0 / 0.12);
+  border-radius: 9999px;
+}
+.thin-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Skip-link untuk pembaca layar / keyboard */
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -3rem;
+  z-index: 100;
+  background: var(--color-primary);
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 12px;
+  font-weight: 600;
+  transition: top 0.2s ease;
+}
+.skip-link:focus {
+  top: 1rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
 }
