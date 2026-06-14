@@ -47,7 +47,11 @@ export default defineConfig(() => {
           ]
         },
         workbox: {
-          globPatterns: ['**/*.{js,css,html,ico,png,svg}']
+          globPatterns: ['**/*.{js,css,html,ico,png,svg}'],
+          // SPA fallback: semua navigasi yang tidak ditemukan di cache dilayani index.html
+          navigateFallback: 'index.html',
+          // Jangan intercept permintaan ke /api/* (untuk backend nanti)
+          navigateFallbackDenylist: [/^\/api\//],
         }
       })
     ],
